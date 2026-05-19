@@ -334,4 +334,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Built by Fatima R. for enterprise-grade e-commerce** 
+**Built by Fatima Rehmat for enterprise-grade e-commerce** 
