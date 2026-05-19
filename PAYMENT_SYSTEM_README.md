@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a comprehensive, enterprise-grade payment system upgrade that transforms the existing basic payment functionality into a production-ready solution suitable for high-paying clients in the USA and MENA markets. The system now supports multiple payment methods, currency conversion, enhanced security, and enterprise-grade UX.
+This is a comprehensive, enterprise-grade payment system upgrade that transforms the existing basic payment functionality into a production-ready solution suitable for high-paying clients in the MENA and USA markets. The system now supports multiple payment methods, currency conversion, enhanced security, and enterprise-grade UX.
 
 ## ✨ Key Features
 
@@ -14,9 +14,9 @@ This is a comprehensive, enterprise-grade payment system upgrade that transforms
 - **Cash on Delivery (COD)** - For MENA markets
 
 ### 💱 Currency Support
-- **USD** - US Dollar (base currency)
-- **AED** - UAE Dirham
 - **SAR** - Saudi Riyal
+- **AED** - UAE Dirham
+- **USD** - US Dollar (base currency)
 - **EUR** - Euro
 - Real-time exchange rates via exchangerate.host API
 - Automatic currency detection based on IP
@@ -189,9 +189,9 @@ Cart → Shipping → Checkout → Payment Method Selection → Payment Processi
 ### Supported Currencies
 | Currency | Symbol | Countries | Tax Rate |
 |----------|--------|-----------|----------|
-| USD | $ | US, CA | 8% |
-| AED | د.إ | UAE | 5% |
 | SAR | ر.س | Saudi Arabia | 15% |
+| AED | د.إ | UAE | 5% |
+| USD | $ | US, CA | 8% |
 | EUR | € | EU Countries | 20% |
 
 ## 🎨 UI Components
@@ -334,4 +334,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Built with ❤️ for enterprise-grade e-commerce** 
+**Built by Fatima R. for enterprise-grade e-commerce** 
